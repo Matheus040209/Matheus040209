@@ -6,9 +6,9 @@
 
 Estou em uma trajetória para me tornar um Desenvolvedor de Sistemas e para alcançar esse objetivo estou realizando um curso no Senai que me ensinou tudo que eu sei, desejo ser uma pessoa bem-sucedida, ajudar pessoas e empresas e desenvolver diferentes sites e aplicativos.
 
-🖥️ Quero ser um desenvolvedor Full-Stack
-💡 Gosto de criar projetos práticos e aprender coisas novas  
-🎮 Curto tecnologia, jogos e soluções que realmente funcionam
+- 🖥️ Quero ser um desenvolvedor Full-Stack
+- 💡 Gosto de criar projetos práticos e aprender coisas novas 
+- 🎮 Curto tecnologia, jogos e soluções que realmente funcionam
 
 
 ---
